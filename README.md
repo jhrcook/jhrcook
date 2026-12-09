@@ -13,11 +13,11 @@
 ### Most recent blogs posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Favorite apps on my Mac](https://joshuacook.netlify.app/post/favorite-apps/)
-- [Quickstart for playing with LLMs locally](https://joshuacook.netlify.app/post/ollama-quickstart/)
-- [Favorite books of 2023](https://joshuacook.netlify.app/post/2023-book-review/)
-- [Build and push a Rust project to Deta on GitHub Actions](https://joshuacook.netlify.app/post/rust-deta-push/)
-- [Leveraging generic type hints of classes in Python](https://joshuacook.netlify.app/post/generic-typehinting-classes/)
+- [The 1000 Genomes Project, reanalyzed: A new analytical baseline for human genomics](https://joshuacook.netlify.app/posts/2026-08-01_1kgp-reanalysis/)
+- [Backpacking in the Golden Trout Wilderness](https://joshuacook.netlify.app/posts/2026-07-02_golden-trout-wilderness/)
+- [Four use cases for &#39;uv&#39; Workspaces](https://joshuacook.netlify.app/posts/2026-05-24_uv-workspace/)
+- [DeepAgents: Testing a journal club agent](https://joshuacook.netlify.app/posts/2026-05-03_deepagents-first-run/)
+- [DeepAgents: Getting Started](https://joshuacook.netlify.app/posts/2026-04-20_deepagents-getting-started/)
 <!-- BLOG-POST-LIST:END -->
 
 All of my [blog posts](https://joshuacook.netlify.app/posts/) and [projects](https://joshuacook.netlify.app/projects/) can be found on my website.
